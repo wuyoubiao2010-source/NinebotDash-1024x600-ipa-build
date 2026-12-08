@@ -22,7 +22,7 @@ jobs:
       - name: Apply custom patch (1024x600 + auto-cast + V6 BLE frame probe)
         run: |
           set -e
-          cat > /tmp/custom.patch.gz.b64 <<'B64EOF
+          cat > /tmp/custom.patch.gz.b64 <<B64EOF
           H4sICKzFF2sAA3BhdGNoLmRpZmYA7FvrUxtXlv9s/xW3XFNbNg+pu9VSS8nuVvRoxd4kjst44tTM
           bplGakCxkLRSY5ukUgXGmDcCG4xtwIBf+MXDsQFZvKrG/8lEt7v1Kf/CntO3EQIL4hAyH2bHlUjq
           7nvP+/zOufc20VhjI6mtbYppRHH6E9F0Mhb1p1JOBf7PpCPOFiWWcH6nXFGckWSL8/u2xu8zMWci
